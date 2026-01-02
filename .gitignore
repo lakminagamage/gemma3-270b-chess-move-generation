@@ -1,0 +1,14 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+/outputs
+/unsloth_compiled_cache
+/gemma-3-270m-it-finetuned-chessinstruct
